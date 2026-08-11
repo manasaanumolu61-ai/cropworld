@@ -1,0 +1,6 @@
+{
+  "name": "CropWorld",
+  "description": "AI Agriculture app to identify crop diseases from leaf photos with climate-smart action advice",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

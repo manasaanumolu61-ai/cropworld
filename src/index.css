@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #F0F6F0;
+    color: #1B2E1D;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+}
+
+.card-polish {
+  background: #E6F2E6;
+  border-radius: 12px;
+  border: 1px solid #C4DDC2;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.04);
+}
+
+.bg-green-primary {
+  background-color: #2D6A4F;
+}
+
+.text-green-primary {
+  color: #2D6A4F;
+}
+
+.bg-green-soft {
+  background-color: #D6ECDF;
+}
+
+.weather-gradient-polish {
+  background: linear-gradient(135deg, #2D6A4F 0%, #1B4332 100%);
+  color: #ffffff;
+}
+
